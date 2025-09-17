@@ -1,0 +1,15 @@
+@import "tailwindcss";
+body{
+    /* height: 100vh;  */
+    /* width: 100vw;  */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */ 
+
+/* color: white; */
+    background-color:gray;    
+} 
+ /* h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+} */
